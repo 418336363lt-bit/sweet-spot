@@ -1,0 +1,12 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local scratch and version backups (kept outside the repo)
+index-v*.html
+*.zip
+
+# Note: .idea/ is intentionally NOT ignored — the genuine WebStorm
+# project files are part of the JetBrains-tool evidence for submission.
